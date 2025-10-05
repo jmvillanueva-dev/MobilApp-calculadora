@@ -7,9 +7,9 @@ import { Text, View } from "react-native";
 const RootLayout = () => {
   return (
     <View style={{ backgroundColor: Colors.background, flex: 1 }}>
+      <StatusBar style="light" />
       <Text>Header</Text>
       <Slot />
-      <StatusBar style="light"></StatusBar>
     </View>
   );
 };
