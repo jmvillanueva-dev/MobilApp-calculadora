@@ -6,6 +6,7 @@ import {
   Text,
   ViewStyle,
 } from "react-native";
+import * as Haptics from "expo-haptics";
 
 type Digit =
   | "0"
@@ -55,19 +56,32 @@ const FAB = memo(function FAB({
     ? { flex: 2, height: size, borderRadius: size / 1, aspectRatio: 2 / 1 }
     : { flex: 1, height: size, borderRadius: size / 1, aspectRatio: 1 / 1 };
 
+  const handlePress = () => {
+    // Vibración diferenciada por tipo de tecla
+    if (digit.match(/[+\-x÷=]/)) {
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
+    } else if (digit === "C") {
+      Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning);
+    } else {
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    }
+
+    onKey(digit);
+  };
+
   return (
-      <Pressable
-      onPress={() => onKey(digit)}
+    <Pressable
+      onPress={handlePress}
       android_ripple={{ color: "rgba(255,255,255,0.15)", borderless: false }}
       style={[styles.base, shape, { backgroundColor: bg }, style]}
       {...rest}
-      >
+    >
       <Text
-          style={[styles.label, { color, fontSize: Math.min(22, size * 0.35) }]}
+        style={[styles.label, { color, fontSize: Math.min(22, size * 0.35) }]}
       >
-          {label ?? digit}
+        {label ?? digit}
       </Text>
-      </Pressable>
+    </Pressable>
   );
 });
 

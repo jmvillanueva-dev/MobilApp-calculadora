@@ -47,10 +47,9 @@ export default function CalculatorApp() {
       style={{
         flexDirection: "row",
         gap: 12,
-        marginBottom: 12,
+        marginBottom: 10,
         justifyContent: "space-between",
         flexWrap: "nowrap",
-        flex: 1,
       }}
     >
       {children}
