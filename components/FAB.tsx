@@ -49,7 +49,7 @@ const FAB = memo(function FAB({
   bg = "#2f2f2f",
   color = "#ffffff",
   style,
-      ...rest
+    ...rest
   }: FABProps) {
   const shape: ViewStyle = extended
     ? { flex: 2, height: size, borderRadius: size / 1, aspectRatio: 2 / 1 }
