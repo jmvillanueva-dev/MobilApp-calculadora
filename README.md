@@ -1,50 +1,112 @@
-# Welcome to your Expo app 👋
+# 📱 MobileApp Calculadora
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Una aplicación de **calculadora moderna** desarrollada con **React Native**, **TypeScript** y **Expo**, inspirada en el estilo de las calculadoras móviles actuales.  
+Este proyecto demuestra un enfoque limpio, modular y con atención a los detalles de **UX/UI**.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Características principales
 
+- 🧮 **Operaciones básicas**: suma, resta, multiplicación y división.  
+- 💡 **Interfaz minimalista** y moderna con estilo oscuro.  
+- 🎨 **Sistema de colores** centralizado en `constants/theme.ts`.  
+- 🔁 **Gestión del estado** de la calculadora en `utils/calculatorLogic.ts`.  
+- ⚡ **Retroalimentación háptica** con `expo-haptics`.  
+- 📱 **Diseño adaptable** tipo app móvil.  
+
+---
+
+## 🧩 Estructura del proyecto
+
+```
+jmvillanueva-dev-mobilapp-calculadora/
+├── app/
+│   ├── _layout.tsx
+│   └── index.tsx
+├── components/
+│   └── FAB.tsx
+├── constants/
+│   └── theme.ts
+├── utils/
+│   └── calculatorLogic.ts
+├── package.json
+└── tsconfig.json
+```
+
+---
+
+## ⚙️ Instalación y ejecución
+
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/jmvillanueva-dev/MobilApp-calculadora.git
+   cd MobilApp-calculadora
+   ```
+
+2. Instala las dependencias:
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. Inicia la aplicación con Expo:
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+Puedes ejecutar la app en:
+- 📱 Dispositivo físico con **Expo Go**.  
+- 💻 Emulador Android o iOS.  
+- 🌐 Navegador web.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🧠 Lógica de la calculadora
 
-## Get a fresh project
+La lógica principal se encuentra en [`utils/calculatorLogic.ts`](./utils/calculatorLogic.ts) e implementa la gestión del estado a través de un modelo basado en `CalculatorState`.  
+Esto permite manejar de forma clara las operaciones, teclas especiales (`C`, `+/-`, `del`) y los cambios de estado entre operandos.
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
+## 💅 Interfaz y experiencia de usuario
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- La interfaz está construida con componentes reutilizables como [`FAB.tsx`](./components/FAB.tsx), un botón flexible con vibración háptica.
+- Se emplea `expo-haptics` para dar una **retroalimentación táctil natural**.
+- La disposición de los botones imita el diseño clásico de calculadoras móviles.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🔧 Tecnologías utilizadas
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- **React Native (Expo)**
+- **TypeScript**
+- **Expo Router**
+- **Expo Haptics**
+- **React Hooks**
+- **ESLint + TypeScript strict mode**
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 📸 Demo del proyecto
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Puedes ver la demo completa en el canal de YouTube:  
+🎥 *[Demo - MobileApp Calculadora](#)* (enlace próximamente)
+
+---
+
+## 📂 Repositorio
+
+🔗 [Repositorio en GitHub](https://github.com/jmvillanueva-dev/MobilApp-calculadora.git)
+
+---
+
+## 👨‍💻 Autor
+
+Desarrollado por **Jhonny Villanueva Montoya**  
+📧 [GitHub @jmvillanueva-dev](https://github.com/jmvillanueva-dev)
+
+---
+
+## 🪪 Licencia
+
+Este proyecto se distribuye bajo la licencia **MIT**.  
+Consulta el archivo `LICENSE` para más detalles.
